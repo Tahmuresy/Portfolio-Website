@@ -136,7 +136,7 @@ const TERM_CMDS = {
     "  clear         clear screen",
   ],
   whoami: () => ["tghiyasi — computational designer, architectural engineer.",
-    "role: directs research + technical dev of the patented JRL system."],
+    "role: directs research + technical dev of the patent-pending JRL system."],
   workflow: () => [
     "HUMAN-ROBOT COLLABORATION LOOP",
     "  1. scan      Orbbec RGBD → point cloud of placed bricks",
@@ -148,7 +148,7 @@ const TERM_CMDS = {
   jrl: () => [
     "JOINTLESS RECIPROCAL LATTICE (JRL)",
     "  connector-free timber framework, tetra-octahedral voxelization.",
-    "  US patent 63/662,495 (provisional 2024 · full filed 2025).",
+    "  US provisional 63/662,495 (2024) · PCT WO2025265076A1 (pub. 2025).",
     "  each member self-supports via reciprocal nexor geometry.",
   ],
   vision: () => [
@@ -159,7 +159,7 @@ const TERM_CMDS = {
     "  output   brick centroid + course boundary → Grasshopper",
   ],
   projects: () => [
-    "  jrl          Jointless Reciprocal Lattice (patented)",
+    "  jrl          Jointless Reciprocal Lattice (patent pending)",
     "  voxel        Voxel-based collaborative assembly (UR20)",
     "  parch        PARchitecture Pavilion — IASS 2024, 2nd place",
     "  diagrid      Diagrid optimization study — ARCC 2025",
@@ -292,7 +292,7 @@ Apps.RDModular = () => (
       <div className="slab">Build order</div>
       Graph-sequenced, robot-first
       <div className="slab">Status</div>
-      Patent 63/662,495
+      Patent pending · WO2025265076A1
     </aside>
   </div>
 );

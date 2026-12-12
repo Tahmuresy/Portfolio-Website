@@ -55,7 +55,7 @@ function PatentP1() {
       <h1 className="ds-h1" style={{fontSize:"26px"}}>System and Method for Designing and Fabricating Three-Dimensional Reciprocal Lattice Structures</h1>
       <div className="ds-meta" style={{margin:"18px 0"}}>
         <div className="row"><dt>APPL. NO.</dt><dd>US 63/662,495</dd></div>
-        <div className="row"><dt>STATUS</dt><dd>Provisional 2024 · Full patent filed 2025</dd></div>
+        <div className="row"><dt>STATUS</dt><dd>Provisional 2024 · PCT application WO2025265076A1, published Dec 2025</dd></div>
         <div className="row"><dt>INVENTOR</dt><dd>Tahmures Ghiyasi (co-inventor)</dd></div>
         <div className="row"><dt>SUPPORT</dt><dd>TTU Office of Research Commercialization</dd></div>
       </div>
@@ -171,13 +171,8 @@ A2.Recycle = () => (
    RÉSUMÉ — WordPad style
    ==================================================================== */
 const CV_EXPERIENCE = [
-  ["AI Developer Intern — Structural Engineering", "Walter P Moore · New York, NY", "May–Aug 2025", [
-    "Interfaced an OpenWebUI backend with Revit using Python and pyRevit, establishing an embedded AI querying environment to retrieve and apply structural calculations (column buckling, footing prediction).",
-    "Translated real-time engineering data into native BIM geometry through automated generative workflows, streamlining pan-ceiling design and sheet documentation for an active project.",
-    "Collaborated with the Emulation Lab to automate structural design workflows, linking design reasoning to computational optimization.",
-  ]],
   ["Graduate Research Assistant", "Texas Tech University · Lubbock, TX", "Aug 2023–Present", [
-    "Direct the research and technical development of the patented Jointless Reciprocal Lattice (JRL) system, establishing novel human–robot collaboration (HRC) protocols for adaptive timber fabrication.",
+    "Direct the research and technical development of the patent-pending Jointless Reciprocal Lattice (JRL) system, establishing novel human–robot collaboration (HRC) protocols for adaptive timber fabrication.",
     "Architected a voxel-based robotic assembly framework, synchronizing UR20 kinematic control with a Jetson AGX Orin pipeline for real-time machine vision and adaptive AI integration.",
     "Serve as reviewer and research assistant in ARCH studios (3601, 3602, 4341, 5334).",
   ]],
@@ -210,7 +205,7 @@ const CV_EDUCATION = [
   ["2012–2016", "B.Sc., Architectural Engineering", "Bu-Ali Sina University, Iran — GPA 3.3/4.0"],
 ];
 const CV_PROJECTS = [
-  ["Jointless Reciprocal Lattice (JRL) System", "Patented connector-free timber framework for robotic fabrication and adaptive human–robot co-assembly workflows."],
+  ["Jointless Reciprocal Lattice (JRL) System", "Patent-pending connector-free timber framework for robotic fabrication and adaptive human–robot co-assembly workflows."],
   ["PARchitecture Pavilion", "Award-winning pavilion from reclaimed golf clubs — 2nd Place, IASS 2024, ETH Zurich."],
   ["Diagrid Optimization Study", "Geometric optimization of diagrid systems under lateral loading — ARCC 2025."],
   ["Voxel-Based Collaborative Assembly", "Multi-agent robotic fabrication platform integrating UR20 and NVIDIA AGX Orin for distributed HRC."],
@@ -248,7 +243,7 @@ A2.Resume = () => (
       <p className="cv-contact">(814) 380-1876 &nbsp;·&nbsp; tghiyasi@ttu.edu &nbsp;·&nbsp; LinkedIn &nbsp;·&nbsp; Google Scholar &nbsp;·&nbsp; Lubbock, TX</p>
       <hr className="ds-rule"/>
       <p className="ds-body" style={{maxWidth:"72ch"}}>Ph.D. candidate with 10+ years of experience in architectural
-        engineering, computational design, and construction automation. Co-inventor of a U.S. patent for the
+        engineering, computational design, and construction automation. Co-inventor on a patent application for the
         Jointless Reciprocal Lattice system. Research focuses on AI-integrated robotic fabrication and
         multi-objective optimization to advance adaptive human–robot collaboration frameworks. Experience
         spans award-winning design projects and industry work developing AI-driven structural engineering tools.</p>
@@ -278,8 +273,8 @@ A2.Resume = () => (
       <div className="ds-label" style={{marginTop:20}}>Patent</div>
       <hr className="ds-rule"/>
       <div className="ds-h3" style={{marginBottom:2}}>System and Method for Designing and Fabricating Three-Dimensional Reciprocal Lattice Structures</div>
-      <p className="ds-body" style={{margin:0,maxWidth:"72ch"}}>USPTO Application No. US 63/662,495 (Provisional 2024;
-        Full Patent Filed 2025) — supported by the TTU Office of Research Commercialization.</p>
+      <p className="ds-body" style={{margin:0,maxWidth:"72ch"}}>USPTO provisional US 63/662,495 (2024); PCT application
+        WO2025265076A1, published December 2025 — supported by the TTU Office of Research Commercialization.</p>
 
       <div className="ds-label" style={{marginTop:20}}>Education</div>
       <hr className="ds-rule"/>
@@ -337,6 +332,14 @@ A2.Contact = () => (
 A2.Projects = ({ open }) => {
   const items = [
     ["mondrian","Mondrian_Generator.exe", I2.Mondrian ? I2.Mondrian() : I2.Exe()],
+    ["paintcell","Painting From Its Own Marks (2026)", I2.Folder()],
+    ["challenge01","Deposit-Referenced Painting Twin (2026)", I2.Folder()],
+    ["fieldpaint","Field Paintings (2026)", I2.Folder()],
+    ["choreo","Choreographies of Tolerance (2026)", I2.Folder()],
+    ["jrl","Jointless Reciprocal Lattice", I2.Folder()],
+    ["tehraninsideout","Tehran Inside-Out (2018)", I2.Folder()],
+    ["canopy","Transformable Canopy (2018)", I2.Folder()],
+    ["stadium","Multifunctional Stadium (2019)", I2.Folder()],
     ["pickplace","Robotic Pick & Place", I2.Folder()],
     ["golfpavilion","Golf Club Pavilion", I2.Folder()],
     ["diagrid","Diagrid Optimization (ARCC 2025)", I2.Folder()],
