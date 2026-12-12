@@ -148,7 +148,7 @@ const TERM_CMDS = {
   jrl: () => [
     "JOINTLESS RECIPROCAL LATTICE (JRL)",
     "  connector-free timber framework, tetra-octahedral voxelization.",
-    "  US provisional 63/662,495 (2024) · PCT WO2025265076A1 (pub. 2025).",
+    "  US application 19/981,522 (filed 2026) · PCT WO2025265076A1 (pub. 2025).",
     "  each member self-supports via reciprocal nexor geometry.",
   ],
   vision: () => [
@@ -292,7 +292,7 @@ Apps.RDModular = () => (
       <div className="slab">Build order</div>
       Graph-sequenced, robot-first
       <div className="slab">Status</div>
-      Patent pending · WO2025265076A1
+      Patent pending · US 19/981,522
     </aside>
   </div>
 );

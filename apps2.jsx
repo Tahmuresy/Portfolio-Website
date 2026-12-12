@@ -50,12 +50,12 @@ A2.PictureViewer = () => {
 function PatentP1() {
   return (
     <div className="doc">
-      <div className="ds-label">United States Patent Application · Provisional</div>
+      <div className="ds-label">United States Patent Application · National Stage</div>
       <hr className="ds-rule"/>
-      <h1 className="ds-h1" style={{fontSize:"26px"}}>System and Method for Designing and Fabricating Three-Dimensional Reciprocal Lattice Structures</h1>
+      <h1 className="ds-h1" style={{fontSize:"26px"}}>System and Method for Designing and Fabricating a Three-Dimensional Reciprocal Lattice Structure</h1>
       <div className="ds-meta" style={{margin:"18px 0"}}>
-        <div className="row"><dt>APPL. NO.</dt><dd>US 63/662,495</dd></div>
-        <div className="row"><dt>STATUS</dt><dd>Provisional 2024 · PCT application WO2025265076A1, published Dec 2025</dd></div>
+        <div className="row"><dt>APPL. NO.</dt><dd>US 19/981,522</dd></div>
+        <div className="row"><dt>STATUS</dt><dd>U.S. application filed Dec 10, 2026 · PCT WO2025265076A1, published Dec 2025 · provisional 63/662,495 (2024)</dd></div>
         <div className="row"><dt>INVENTOR</dt><dd>Tahmures Ghiyasi (co-inventor)</dd></div>
         <div className="row"><dt>SUPPORT</dt><dd>TTU Office of Research Commercialization</dd></div>
       </div>
@@ -272,9 +272,9 @@ A2.Resume = () => (
 
       <div className="ds-label" style={{marginTop:20}}>Patent</div>
       <hr className="ds-rule"/>
-      <div className="ds-h3" style={{marginBottom:2}}>System and Method for Designing and Fabricating Three-Dimensional Reciprocal Lattice Structures</div>
-      <p className="ds-body" style={{margin:0,maxWidth:"72ch"}}>USPTO provisional US 63/662,495 (2024); PCT application
-        WO2025265076A1, published December 2025 — supported by the TTU Office of Research Commercialization.</p>
+      <div className="ds-h3" style={{marginBottom:2}}>System and Method for Designing and Fabricating a Three-Dimensional Reciprocal Lattice Structure</div>
+      <p className="ds-body" style={{margin:0,maxWidth:"72ch"}}>U.S. Patent Application No. 19/981,522, filed December 2026 (national stage of
+        PCT WO2025265076A1, published December 2025; provisional 63/662,495, 2024) — supported by the TTU Office of Research Commercialization.</p>
 
       <div className="ds-label" style={{marginTop:20}}>Education</div>
       <hr className="ds-rule"/>
